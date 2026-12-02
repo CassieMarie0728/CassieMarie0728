@@ -1,0 +1,36 @@
+name: Feed the Damn Snake
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Generate Cass's contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/cass-snake.svg?color_snake=#981518&color_dots=#ebedf0,#d4c5c6,#b87579,#981518,#600b0d
+            dist/cass-snake-dark.svg?palette=github-dark&color_snake=#a8a9ad&color_dots=#161b22,#3a383d,#64272c,#981518,#e34b52
+            dist/cass-snake.gif?color_snake=#a8a9ad&color_dots=#0b0f0f,#3a383d,#64272c,#981518,#e34b52&color_background=#0b0f0f
+
+      - name: Save animations to the output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
