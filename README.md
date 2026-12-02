@@ -163,6 +163,17 @@ empire, organize my digital junk drawers, and build emotionally intelligent apps
 
 [![Twitter Follow](https://img.shields.io/twitter/follow/CassieMarie0728?style=social)](https://twitter.com/CassieMarie0728)
 
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/CassieMarie0728/CassieMarie0728/output/cass-snake-dark.svg"
+  />
+  <img
+    alt="A snake devouring Cass's GitHub contributions"
+    src="https://raw.githubusercontent.com/CassieMarie0728/CassieMarie0728/output/cass-snake.svg"
+  />
+</picture>
+
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=CassieMarie0728&theme=dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)
 
 ![GitHub Stats](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CassieMarie0728&theme=monokai)
